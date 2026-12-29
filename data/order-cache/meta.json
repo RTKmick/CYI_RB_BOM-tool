@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T14:43:58.360Z",
+  "generatedAt": "2026-12-29T23:15:00.140Z",
   "range": {
     "startDate": "10/30/2026",
     "endDate": "12/29/2026",
-    "digiStartIso": "2026-10-30T14:43:57.097Z",
-    "digiEndIso": "2026-12-29T14:43:57.097Z"
+    "digiStartIso": "2026-10-30T23:14:59.333Z",
+    "digiEndIso": "2026-12-29T23:14:59.333Z"
   },
   "mouser": {
     "httpStatus": 200,
